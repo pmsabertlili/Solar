@@ -58,3 +58,5 @@ Carthage/Build
 
 fastlane/report.xml
 fastlane/screenshots
+config.bat
+node_modules
